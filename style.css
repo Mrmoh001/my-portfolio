@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+/* HOME / HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  padding-top: 60px;
+}
+
+.hero h1 {
+  color: #111;
+}
+
+.hero .lead {
+  color: #555;
+}
+
+/* SECTIONS */
+section {
+  scroll-margin-top: 70px;
+}
+
+section h2 {
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+}
+
+#about h2, #projects h2, #favourites h2, #contact h2 {
+  display: block;
+}
+
+/* ABOUT */
+#about .bg-light {
+  border-left: 4px solid #212529;
+}
+
+/* PROJECT CARDS */
+.card {
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+/* FAVOURITES */
+#favourites .border {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#favourites .border:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* CONTACT */
+#contact a {
+  text-decoration: none;
+  color: #212529;
+  font-weight: 500;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+footer small {
+  opacity: 0.8;
+}
+
+/* ACTIVE NAV LINK */
+.nav-link.active {
+  color: #000 !important;
+  font-weight: 700;
+  border-bottom: 2px solid #000;
+}
